@@ -22,11 +22,19 @@
 - IP independence: engine + rules know no Pokémon. All IP (names, sprites, sound, text) in swappable content pack. Own monsters pack must run same game.
 - Fan-game IP risk = accepted baseline. No routine warnings. Warn only high-risk moves: money (ads, donations, sales), app stores, official logos/trademarks up front, ripped official music/audio.
 
+## Roadmap
+- `ROADMAP.md`: short-term only. One goal, few ordered steps, checkboxes.
+- Step: small, ends working + committed. Done = visible result.
+- Work top open step. Plan shifts → edit roadmap.
+- All done → replace whole file with next goal. Old one lives in git.
+- New ideas → doc, not roadmap.
+
 ## Self-contained
 - Code + doc readable from scratch. No chat/meta refs: no "Claude decided", "option B", outside feedback.
 
 ## Code
 - Good practice. Copy existing patterns: names, structure, style.
+- Good practice ≠ over-built. Fit current need. No robustness/scale for maybe-later.
 - No comments. Exception: external quirk, or why no name can tell.
 - Name well > comment.
 
