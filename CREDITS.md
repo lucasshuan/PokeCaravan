@@ -4,7 +4,7 @@ PokéCaravan is an unofficial, free, non-commercial fan game. No ads, no purchas
 
 Pokémon and all related names, characters and designs © Nintendo / Creatures / Game Freak / The Pokémon Company. The game will be taken down if the rights holders ask.
 
-Original code © PokéCaravan contributors. Parts of the code, art and music are made with AI assistance, then reviewed and edited by the contributors.
+PokéCaravan is made by one developer. Parts of the code, art and music are made with AI assistance, then reviewed and edited by the developer.
 
 ## Rules
 
