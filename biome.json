@@ -4,5 +4,8 @@
 		"enabled": true,
 		"clientKind": "git",
 		"useIgnoreFile": true
+	},
+	"html": {
+		"experimentalFullSupportEnabled": true
 	}
 }

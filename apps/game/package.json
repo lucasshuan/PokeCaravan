@@ -1,0 +1,23 @@
+{
+	"name": "@pokecaravan/game",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"dev": "vite",
+		"build": "vite build",
+		"preview": "vite preview",
+		"typecheck": "svelte-check"
+	},
+	"dependencies": {
+		"@pokecaravan/content-pokemon": "workspace:*",
+		"@pokecaravan/core": "workspace:*",
+		"phaser": "catalog:",
+		"svelte": "catalog:"
+	},
+	"devDependencies": {
+		"@sveltejs/vite-plugin-svelte": "catalog:",
+		"svelte-check": "catalog:",
+		"typescript": "catalog:svelte-check",
+		"vite": "catalog:"
+	}
+}
