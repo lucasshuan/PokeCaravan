@@ -19,17 +19,20 @@ PokéCaravan is made by one developer, in the open: the full source and its hist
 
 ## AI
 
-| Tool | Used for | Terms |
-| --- | --- | --- |
+| Tool                    | Used for                           | Terms                                              |
+| ----------------------- | ---------------------------------- | -------------------------------------------------- |
 | Claude Code (Anthropic) | Code, design docs, commit messages | [Anthropic terms](https://www.anthropic.com/legal) |
 
 ## Assets
 
-| Asset | Source | Author | License / terms |
-| --- | --- | --- | --- |
+| Asset                      | Source                                             | Author                                                                          | License / terms                                                       |
+| -------------------------- | -------------------------------------------------- | ------------------------------------------------------------------------------- | --------------------------------------------------------------------- |
 | Pokémon box and item icons | [PokéSprite](https://github.com/msikma/pokesprite) | Sprites: Nintendo / Creatures / Game Freak. Collection: msikma and contributors | Sprite images © Nintendo / Creatures / Game Freak. Code and data: MIT |
 
 ## Libraries
 
-| Library | Used for | License |
-| --- | --- | --- |
+| Library                       | Used for                                      | License           |
+| ----------------------------- | --------------------------------------------- | ----------------- |
+| [Node.js](https://nodejs.org) | Runtime for tools, tests and builds           | MIT               |
+| [pnpm](https://pnpm.io)       | Package manager, workspaces, Node version pin | MIT               |
+| [Biome](https://biomejs.dev)  | Lint and format                               | MIT or Apache-2.0 |
