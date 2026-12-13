@@ -40,7 +40,7 @@
 
 ## Git
 - Pull latest before work. Never push.
-- Task/feature done → cheap checks, changed code only, < 1 min. Never mid-work.
-- Commit often: each working step.
+- Task/feature done → checks < 1 min: cheapest only (lint, format) or changed code only (e.g. `vitest --changed`). Never full project. Never mid-work.
+- Commit often: each working step. Step commits: no checks.
 - Format: `type: short desc`. No scope `()`.
 - Types: feat fix refactor chore docs style test perf build ci.
