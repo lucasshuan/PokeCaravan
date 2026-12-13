@@ -18,3 +18,4 @@ Original code © PokéCaravan contributors.
 
 | Asset | Source | Author | License / terms |
 | --- | --- | --- | --- |
+| Pokémon box and item icons | [PokéSprite](https://github.com/msikma/pokesprite) | Sprites: Nintendo / Creatures / Game Freak. Collection: msikma and contributors | Sprite images © Nintendo / Creatures / Game Freak. Code and data: MIT |
