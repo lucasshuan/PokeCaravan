@@ -1,0 +1,8 @@
+{
+	"id": "made-up",
+	"species": [
+		{ "id": "emberling", "name": "Emberling" },
+		{ "id": "tidepup", "name": "Tidepup" },
+		{ "id": "mossback", "name": "Mossback" }
+	]
+}

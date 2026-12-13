@@ -2,3 +2,7 @@ packages:
   - apps/*
   - packages/*
   - tools/*
+catalog:
+  fast-check: 4.11.0
+  typescript: 7.0.2
+  vitest: 5.1.2
