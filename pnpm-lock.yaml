@@ -222,6 +222,9 @@ importers:
       node:
         specifier: runtime:26.15.0
         version: runtime:26.15.0
+      vitest:
+        specifier: 'catalog:'
+        version: 5.1.2(vite@8.4.2)
 
   apps/game:
     dependencies:
