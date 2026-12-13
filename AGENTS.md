@@ -3,11 +3,12 @@
 ## Mode
 - Caveman ultra: think, reply, commit msgs. Use `caveman:caveman` skill, level ultra.
 - Code names: full, clear. Never caveman.
+- Ask user freely (question tool): intent, taste, trade-offs, gaps. Ask > guess.
 
 ## Docs
 - Design: artifact slug `ff958018-219d-4976-b69b-12c0412d272b`. Public.
 - Files: 01 design · 02 content · 03 cast · 04 tech. Huge: `read_file` paths → grep local.
-- Role: challenge choices, explore options, brainstorm, find reference games, propose redesign.
+- Role: challenge choices (user's too: cold, no rubber-stamp), explore options, brainstorm, find reference games, propose redesign.
 - Prompt drifts from plan → warn/interrupt. Direction agreed → update doc.
 - Code drifts from doc → warn user short. No auto doc update.
 - Lose no idea. Use doc tags: FIXED OPEN TEST PARKED. Discarded → keep + why.
@@ -21,6 +22,13 @@
 - Public repo → no secrets, keys, personal data committed. Ever.
 - IP independence: engine + rules know no Pokémon. All IP (names, sprites, sound, text) in swappable content pack. Own monsters pack must run same game.
 - Fan-game IP risk = accepted baseline. No routine warnings. Warn only high-risk moves: money (ads, donations, sales), app stores, official logos/trademarks up front, ripped official music/audio.
+
+## Prototype
+- Phase: prototype. Try many things. Fail → delete code; doc keeps idea + why.
+- Build for change, not size. Seams: core · content pack · view · UI · server. 2D→3D, offline→online, art swap → one area changes.
+- Seams cheap → yes. Speculative layers, maybe-later abstractions → no.
+- Experiment = own folder/module. Delete = no traces.
+- Stack = best current pick, not dogma. Swap behind seams.
 
 ## Roadmap
 - `ROADMAP.md`: short-term only. One goal, few ordered steps, checkboxes.
