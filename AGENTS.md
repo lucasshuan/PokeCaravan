@@ -50,5 +50,6 @@
 - Pull latest before work. Never push.
 - Task/feature done → checks < 1 min: cheapest only (lint, format) or changed code only (e.g. `vitest --changed`). Never full project. Never mid-work.
 - Commit often: each working step. Step commits: no checks.
+- CI: full checks OK (remote, not blocking).
 - Format: `type: short desc`. No scope `()`.
 - Types: feat fix refactor chore docs style test perf build ci.
