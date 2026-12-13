@@ -1,0 +1,7 @@
+{
+	"id": "pokemon",
+	"species": [
+		{ "id": "krabby", "name": "Krabby" },
+		{ "id": "wartortle", "name": "Wartortle" }
+	]
+}

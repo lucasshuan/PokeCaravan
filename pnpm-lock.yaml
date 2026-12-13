@@ -204,6 +204,18 @@ importers:
         specifier: runtime:26.15.0
         version: runtime:26.15.0
 
+  packages/content-pokemon:
+    devDependencies:
+      '@pokecaravan/core':
+        specifier: workspace:*
+        version: link:../core
+      typescript:
+        specifier: 'catalog:'
+        version: 7.0.2
+      vitest:
+        specifier: 'catalog:'
+        version: 5.1.2(vite@8.4.2)
+
   packages/core:
     devDependencies:
       fast-check:

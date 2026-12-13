@@ -1,0 +1,17 @@
+{
+	"name": "@pokecaravan/content-pokemon",
+	"private": true,
+	"type": "module",
+	"exports": {
+		"./pack.json": "./src/pack.json"
+	},
+	"scripts": {
+		"test": "vitest run",
+		"typecheck": "tsc"
+	},
+	"devDependencies": {
+		"@pokecaravan/core": "workspace:*",
+		"typescript": "catalog:",
+		"vitest": "catalog:"
+	}
+}
