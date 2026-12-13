@@ -19,6 +19,7 @@
 - Cost-benefit rules all. Big work, big gain → yes. Small work, small gain → yes. Big work, small gain → no.
 - Outside asset → row in `CREDITS.md` first.
 - IP independence: engine + rules know no Pokémon. All IP (names, sprites, sound, text) in swappable content pack. Own monsters pack must run same game.
+- Fan-game IP risk = accepted baseline. No routine warnings. Warn only high-risk moves: money (ads, donations, sales), app stores, official logos/trademarks up front, ripped official music/audio.
 
 ## Self-contained
 - Code + doc readable from scratch. No chat/meta refs: no "Claude decided", "option B", outside feedback.
