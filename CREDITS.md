@@ -31,15 +31,16 @@ PokéCaravan is made by one developer, in the open: the full source and its hist
 
 ## Libraries
 
-| Library                                                    | Used for                                      | License           |
-| ---------------------------------------------------------- | --------------------------------------------- | ----------------- |
-| [Node.js](https://nodejs.org)                              | Runtime for tools, tests and builds           | MIT               |
-| [pnpm](https://pnpm.io)                                    | Package manager, workspaces, Node version pin | MIT               |
-| [Biome](https://biomejs.dev)                               | Lint and format                               | MIT or Apache-2.0 |
-| [TypeScript](https://www.typescriptlang.org)               | Language and type checks                      | Apache-2.0        |
-| [Vitest](https://vitest.dev)                               | Tests                                         | MIT               |
-| [fast-check](https://fast-check.dev)                       | Property-based tests                          | MIT               |
-| [Vite](https://vite.dev)                                   | Dev server and build                          | MIT               |
-| [Svelte](https://svelte.dev)                               | UI overlay                                    | MIT               |
-| [svelte-check](https://github.com/sveltejs/language-tools) | Type checks for Svelte files                  | MIT               |
-| [Phaser](https://phaser.io)                                | Board rendering                               | MIT               |
+| Library                                                         | Used for                                      | License           |
+| --------------------------------------------------------------- | --------------------------------------------- | ----------------- |
+| [Node.js](https://nodejs.org)                                   | Runtime for tools, tests and builds           | MIT               |
+| [pnpm](https://pnpm.io)                                         | Package manager, workspaces, Node version pin | MIT               |
+| [Biome](https://biomejs.dev)                                    | Lint and format                               | MIT or Apache-2.0 |
+| [TypeScript](https://www.typescriptlang.org)                    | Language and type checks                      | Apache-2.0        |
+| [Vitest](https://vitest.dev)                                    | Tests                                         | MIT               |
+| [fast-check](https://fast-check.dev)                            | Property-based tests                          | MIT               |
+| [Vite](https://vite.dev)                                        | Dev server and build                          | MIT               |
+| [Svelte](https://svelte.dev)                                    | UI overlay                                    | MIT               |
+| [svelte-check](https://github.com/sveltejs/language-tools)      | Type checks for Svelte files                  | MIT               |
+| [Phaser](https://phaser.io)                                     | Board rendering                               | MIT               |
+| [Wrangler](https://developers.cloudflare.com/workers/wrangler/) | Deploy to Cloudflare Workers                  | MIT or Apache-2.0 |
